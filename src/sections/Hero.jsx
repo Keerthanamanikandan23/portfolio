@@ -1,5 +1,5 @@
 import { motion } from "framer-motion"
-import resume from "../assets/resume/Keerthana resume.pdf"
+import resume from "../assets/resume/resume.pdf"
 function Hero() {
   return (
     <section className="min-h-screen bg-black text-white flex items-center justify-center px-6">
