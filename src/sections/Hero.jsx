@@ -1,5 +1,5 @@
 import { motion } from "framer-motion"
-import resume from "../assets/resume/resume.pdf"
+import resume from "../assets/resume/Keerthana resume.pdf"
 function Hero() {
   return (
     <section className="min-h-screen bg-black text-white flex items-center justify-center px-6">
@@ -47,7 +47,7 @@ function Hero() {
             download
             className="border border-gray-700 px-8 py-4 rounded-2xl hover:border-white transition"
           >
-          Download Resume
+           Download Resume
           </a>
 
         </div>
